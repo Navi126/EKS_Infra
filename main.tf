@@ -64,7 +64,7 @@ resource "aws_security_group" "dev_cluster_sg" {
   }
 }
 
-resource "aws_security_group" "devop_node_sg" {
+resource "aws_security_group" "dev_node_sg" {
   vpc_id = aws_vpc.dev_vpc.id
 
   ingress {
